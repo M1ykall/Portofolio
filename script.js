@@ -206,7 +206,7 @@
         },
         {
           label: "SMP (7-9)",
-          src: "assets/projects/kabiru-smp.jpg",
+          src: "assets/projects/kabiru-smp.png",
           width: 799,
           height: 583,
           alt: "Tangkapan layar Kabiru Side Quest jenjang SMP kelas 7 sampai 9 menampilkan quest Ekspedisi Robot Penjelajah dan Laboratorium Lampu Pintar",

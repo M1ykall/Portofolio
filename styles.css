@@ -748,7 +748,9 @@ p {
 
 .gallery-stage-btn {
   display: block;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
   padding: 0;
   border: 1px solid var(--rule);
   border-radius: var(--radius-md);
@@ -766,7 +768,8 @@ p {
 }
 
 .gallery-stage-btn img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
   display: block;
   transition: opacity 220ms ease;
@@ -878,9 +881,11 @@ p {
 }
 
 .lightbox-figure img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
   max-height: 70dvh;
+  margin-inline: auto;
   object-fit: contain;
   border: 1px solid var(--rule);
   border-radius: var(--radius-sm);
