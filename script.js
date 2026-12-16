@@ -191,24 +191,24 @@
         {
           label: "SD Awal (1-3)",
           src: "assets/projects/kabiru-sd-awal.png",
-          width: 1024,
-          height: 596,
+          width: 741,
+          height: 558,
           alt: "Tangkapan layar Kabiru Side Quest jenjang SD Awal kelas 1 sampai 3 menampilkan quest Robot Pengantar Bekal dan Studio Musik Pola",
           caption: "Tampilan pilihan quest jenjang SD Awal (Kelas 1 sampai 3): Robot Pengantar Bekal dan Studio Musik Pola."
         },
         {
           label: "SD Akhir (4-6)",
           src: "assets/projects/kabiru-sd-akhir.png",
-          width: 1024,
-          height: 549,
+          width: 671,
+          height: 503,
           alt: "Tangkapan layar Kabiru Side Quest jenjang SD Akhir kelas 4 sampai 6 menampilkan quest Misi Bank Sampah dan Petani Blok",
           caption: "Tampilan pilihan quest jenjang SD Akhir (Kelas 4 sampai 6): Misi Bank Sampah dan Petani Blok."
         },
         {
           label: "SMP (7-9)",
           src: "assets/projects/kabiru-smp.jpg",
-          width: 1024,
-          height: 642,
+          width: 799,
+          height: 583,
           alt: "Tangkapan layar Kabiru Side Quest jenjang SMP kelas 7 sampai 9 menampilkan quest Ekspedisi Robot Penjelajah dan Laboratorium Lampu Pintar",
           caption: "Tampilan pilihan quest jenjang SMP (Kelas 7 sampai 9): Ekspedisi Robot Penjelajah dan Laboratorium Lampu Pintar."
         }
